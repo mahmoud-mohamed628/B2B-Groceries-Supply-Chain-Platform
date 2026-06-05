@@ -1,0 +1,6 @@
+{
+  "name": "B2B Groceries Supply Chain Platform",
+  "description": "Une plateforme B2B connectant les épiceries de quartier (Hanouts) et les distributeurs marocains pour l'automatisation des commandes, le suivi de stock en temps réel et le filtrage géographique.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
